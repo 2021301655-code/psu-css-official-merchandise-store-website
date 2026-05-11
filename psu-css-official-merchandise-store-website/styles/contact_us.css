@@ -1,64 +1,92 @@
-
         :root {
-            --primary-blue: #0061c1;
-            --dark-blue: #004085;
-            --footer-blue: #003366;
-            --text-dark: #1a1a1a;
-            --text-muted: #555;
-            --white: #ffffff;
-            --border-color: #e0e0e0;
-        }
+  --primary-blue: #0061c1;
+  --dark-blue: #004085;
+  --footer-blue: #003366;
+  --text-dark: #1a1a1a;
+  --text-muted: #666;
+  --white: #ffffff;
+  --border-color: #e0e0e0;
+  --bg-light: #f9f9f9;
+}
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Inter', sans-serif;
-        }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
 
-        body {
-            background-color: var(--white);
-            color: var(--text-dark);
-            line-height: 1.6;
-        }
+body {
+  background-color: var(--white);
+  color: var(--text-dark);
+}
 
-        /* --- Header --- */
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 12px 5%;
-            background: var(--white);
-            border-bottom: 1px solid #eee;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
+/* --- Header --- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 5%;
+  background: var(--white);
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
 
-        .logo-section {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
 
-        .ccs-logo {
-            background: var(--primary-blue);
-            color: white;
-            padding: 6px 10px;
-            border-radius: 4px;
-            font-weight: bold;
-            font-size: 1.1rem;
-        }
+.ccs-logo {
+  background: var(--primary-blue);
+  color: white;
+  padding: 10px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
 
-        .logo-text h1 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; }
-        .logo-text p { font-size: 0.7rem; color: var(--text-muted); }
+.logo-text h1 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.logo-text p {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
 
-        nav ul { display: flex; list-style: none; gap: 20px; }
-        nav a { text-decoration: none; color: var(--text-dark); font-size: 0.9rem; font-weight: 500; }
-        nav .active { border: 1px solid #333; padding: 4px 10px; border-radius: 4px; }
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+nav a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+nav .active {
+  border: 1px solid #333;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
 
-        .user-actions { display: flex; gap: 15px; align-items: center; }
-        .user-actions a { text-decoration: none; color: var(--text-dark); font-size: 0.9rem; }
+.user-actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.user-actions a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+}
+
 
         /* --- Hero Section --- */
         .contact-hero {
