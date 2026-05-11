@@ -43,7 +43,7 @@ header {
 .ccs-logo {
   background: var(--primary-blue);
   color: white;
-  padding: 6px 10px;
+  padding: 10px 10px;
   border-radius: 4px;
   font-weight: bold;
   font-size: 1.1rem;
@@ -90,14 +90,14 @@ nav .active {
 /* ===== Hero Banner ===== */
 .hero {
   background-color: #1a56c4;
-  padding: 60px 40px;
+  padding: 50px 140px;
 }
 
 .hero__title {
   font-size: 36px;
   font-weight: 700;
   color: #ffffff;
-  margin-bottom: 10px;
+  margin-bottom: 20px;
 }
 
 .hero__subtitle {
