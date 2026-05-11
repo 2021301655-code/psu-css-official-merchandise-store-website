@@ -3,9 +3,10 @@
   --dark-blue: #004085;
   --footer-blue: #003366;
   --text-dark: #1a1a1a;
-  --text-muted: #555;
+  --text-muted: #666;
   --white: #ffffff;
   --border-color: #e0e0e0;
+  --bg-light: #f9f9f9;
 }
 
 * {
@@ -18,7 +19,6 @@
 body {
   background-color: var(--white);
   color: var(--text-dark);
-  line-height: 1.6;
 }
 
 /* --- Header --- */
@@ -43,7 +43,7 @@ header {
 .ccs-logo {
   background: var(--primary-blue);
   color: white;
-  padding: 6px 10px;
+  padding: 10px 10px;
   border-radius: 4px;
   font-weight: bold;
   font-size: 1.1rem;
