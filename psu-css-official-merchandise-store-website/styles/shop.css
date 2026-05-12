@@ -137,6 +137,7 @@ nav .active {
   cursor: pointer;
   transition: 0.2s;
   color: var(--text-dark);
+  text-decoration: none;
 }
 
 .filter-btn.active {
