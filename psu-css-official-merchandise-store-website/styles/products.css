@@ -119,7 +119,6 @@ nav a {
 .product-category {
   font-size: 0.8rem;
   color: var(--text-muted);
-  text-transform: lowercase;
   margin-bottom: 5px;
 }
 
