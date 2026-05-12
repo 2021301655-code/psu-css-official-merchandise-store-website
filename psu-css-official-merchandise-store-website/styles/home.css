@@ -221,7 +221,9 @@ nav .active {
   aspect-ratio: 1/1;
   background: #eee;
   border-radius: 10px;
-  object-fit: cover;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .product-info {
