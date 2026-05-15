@@ -166,16 +166,6 @@ footer {
   opacity: 0.7;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
-  nav {
-    display: none;
-  } /* Hide nav on mobile for simplicity */
-}
-
 a {
   text-decoration: none; 
   color: inherit;       
