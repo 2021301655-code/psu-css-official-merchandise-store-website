@@ -226,3 +226,8 @@ nav .active {
             .contact-grid { grid-template-columns: 1fr; }
             .footer-grid { grid-template-columns: 1fr; }
         }
+
+a {
+  text-decoration: none; 
+  color: inherit;       
+}
