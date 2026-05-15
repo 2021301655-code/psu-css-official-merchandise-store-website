@@ -175,3 +175,8 @@ footer {
     display: none;
   } /* Hide nav on mobile for simplicity */
 }
+
+a {
+  text-decoration: none; 
+  color: inherit;       
+}
