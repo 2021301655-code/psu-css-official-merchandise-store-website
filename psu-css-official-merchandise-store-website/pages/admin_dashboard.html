@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PSU CCS Merch Store – Admin Dashboard</title>
+  <link rel="stylesheet" href="/psu-css-official-merchandise-store-website/styles/admin_dashboard.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="/psu-css-official-merchandise-store-website/styles/login.css">
+</head>
+<body>
+     <header>
+        <div class="logo-section">
+            <div class="ccs-logo">CCS</div>
+            <div class="logo-text">
+                <h1>PSU College of Computing Studies</h1>
+                <p>Official Merchandise Store</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/psu-css-official-merchandise-store-website/pages/index.html">Home</a></li>
+                <li><a href="/psu-css-official-merchandise-store-website/pages/shop/shop.html">Shop</a></li>
+                <li><a href="/psu-css-official-merchandise-store-website/pages/about_us.html">About Us</a></li>
+                <li><a href="/psu-css-official-merchandise-store-website/pages/contact_us.html">Contact Us</a></li>
+                <li><a href="/psu-css-official-merchandise-store-website/pages/announcements.html">Announcements</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <a href="/psu-css-official-merchandise-store-website/pages/login.html"><i class="fa-regular fa-user"></i> Login</a>
+            <a href="/psu-css-official-merchandise-store-website/pages/cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </header>
+
+ <section class="hero">
+        <h2>Admin Dashboard</h2>
+        <p>PSU CCS Merchandise Management</p>
+  </section>
+
+  <main class="main">
+    <section class="stats">
+      <div class="stat-card">
+        <div class="stat-card__body">
+          <span class="stat-card__label">Total Products</span>
+          <span class="stat-card__value">42</span>
+        </div>
+        <div class="stat-card__icon stat-card__icon--blue">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/>
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/>
+          </svg>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__body">
+          <span class="stat-card__label">Low Stock Items</span>
+          <span class="stat-card__value stat-card__value--red">5</span>
+        </div>
+        <div class="stat-card__icon stat-card__icon--red">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__body">
+          <span class="stat-card__label">Pending Orders</span>
+          <span class="stat-card__value">12</span>
+        </div>
+        <div class="stat-card__icon stat-card__icon--amber">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-card__body">
+          <span class="stat-card__label">Total Revenue</span>
+          <span class="stat-card__value">₱45,899</span>
+        </div>
+        <div class="stat-card__icon stat-card__icon--green">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>
+          </svg>
+        </div>
+      </div>
+
+    </section>
+    <section class="dashboard-row">
+      <div class="card">
+        <div class="card__header">
+          <h2 class="card__title">Recent Orders</h2>
+          <button class="btn-outline">View All</button>
+        </div>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Customer</th>
+              <th>Total</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="table__id">ORD-001</td>
+              <td>Juan Dela Cruz</td>
+              <td>₱1299</td>
+              <td><span class="badge badge--pending">pending</span></td>
+            </tr>
+            <tr>
+              <td class="table__id">ORD-002</td>
+              <td>Maria Santos</td>
+              <td>₱599</td>
+              <td><span class="badge badge--processing">processing</span></td>
+            </tr>
+            <tr>
+              <td class="table__id">ORD-003</td>
+              <td>Pedro Garcia</td>
+              <td>₱2199</td>
+              <td><span class="badge badge--shipped">shipped</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <div class="card__header">
+          <h2 class="card__title">Low Stock Alert</h2>
+          <span class="badge-pill">5 Items</span>
+        </div>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Category</th>
+              <th>Stock</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="table__product">Code Hearted T-Shirt</td>
+              <td>Apparel</td>
+              <td class="table__stock table__stock--red">3</td>
+            </tr>
+            <tr>
+              <td class="table__product">Class Of 2025 Nameplate</td>
+              <td>Accessories</td>
+              <td class="table__stock table__stock--red">5</td>
+            </tr>
+            <tr>
+              <td class="table__product">Code Hearted Polo-Shirt</td>
+              <td>Accessories</td>
+              <td class="table__stock table__stock--red">2</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </section>
+
+    <section class="actions">
+
+      <div class="action-card">
+        <h3 class="action-card__title">Manage Products</h3>
+        <p class="action-card__desc">Add, edit, or remove products from the store inventory</p>
+        <button class="btn-primary">Go to Products</button>
+      </div>
+
+      <div class="action-card">
+        <h3 class="action-card__title">Manage Stock</h3>
+        <p class="action-card__desc">Update inventory levels and track product availability</p>
+        <button class="btn-primary">Go to Inventory</button>
+      </div>
+
+      <div class="action-card">
+        <h3 class="action-card__title">Manage Orders</h3>
+        <p class="action-card__desc">Process orders, update statuses, and handle customer requests</p>
+        <button class="btn-primary">Go to Orders</button>
+      </div>
+
+    </section>
+
+  </main>
+
+   <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                    <div class="ccs-logo" style="font-size: 0.9rem;">CCS</div>
+                    <strong>Merch Store</strong>
+                </div>
+                <p style="font-size: 0.8rem; opacity: 0.8;">Official merchandise store of Pampanga State University's College of Computing Studies Department.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/shop/shop.html">
+                            All Products
+                        </a>
+                    </li>
+                     <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/shop/shop.html">
+                            Student Designs
+                        </a>
+                    </li>
+                      <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/shop/shop.html">
+                            New Arrivals
+                        </a>
+                    </li>
+                      <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/shop/bundles.html">
+                            Special Offers
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/about_us.html">
+                            About CCS Store
+                        </a>
+                    </li>
+                      <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/announcements.html">
+                            Order and Pickup
+                        </a>
+                    </li>
+                      <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/contact_us.html">
+                            Contact Us
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com" target="_blank">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com" target="_blank">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="https://www.gmail.com" target="_blank">
+                        <i class="fa-regular fa-envelope"></i>
+                    </a>
+                </div>
+                <ul style="font-size: 0.8rem;">
+                    <li>ccsmerch@psu.edu.ph</li>
+                    <li>Pampanga State University, Cabambangan, Bacolor, Pampanga, 2001, Philippines</li>
+                    <li>CCS Department Office</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Pampanga State University - College of Computing Studies. Designed by CCS students.
+        </div>
+    </footer>
+</body>
+</html>
