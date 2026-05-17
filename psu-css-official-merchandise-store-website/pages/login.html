@@ -44,12 +44,12 @@
                 Sign in to your PSU CCS Merchandise account
             </p>
 
-            <form action="user_dashboard.html">
+            <form id="login-form">
                 <label>Email</label>
-                <input type="email" placeholder="student@psu.edu.ph" required>
+                <input id="email-input" type="email" placeholder="student@psu.edu.ph" required>
 
                 <label>Password</label>
-                <input type="password" required>
+                <input id="password-input" type="password" required>
 
                 <button type="submit">Sign In</button>
             </form>
@@ -58,6 +58,8 @@
             <div class="register">
                 Don't have an account?
                 <a href="/psu-css-official-merchandise-store-website/pages/register.html">Register here</a>
+                <br>
+                <span>Note: use "admin@gmail.com" to log in as Admin</span>
             </div>
         </div>
     </div>
@@ -141,5 +143,7 @@
         </div>
     </footer>
 
+    <script src="/psu-css-official-merchandise-store-website/scripts/login.js">
+    </script>
 </body>
 </html>
