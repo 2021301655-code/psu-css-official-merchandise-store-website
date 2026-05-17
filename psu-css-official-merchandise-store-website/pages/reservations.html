@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations</title>
+    <link rel = "stylesheet" href = "/psu-css-official-merchandise-store-website/styles/reservations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+        <div class="logo-section">
+            <div class="ccs-logo">CCS</div>
+            <div class="logo-text">
+                <h1>PSU College of Computing Studies</h1>
+                <p>Official Merchandise Store</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/psu-css-official-merchandise-store-website/pages/index.html">Home</a></li>
+                <li><a href="/psu-css-official-merchandise-store-website/pages/shop/shop.html">Shop</a></li>
+                <li><a href="/psu-css-official-merchandise-store-website/pages/about_us.html">About Us</a></li>
+                <li><a href="/psu-css-official-merchandise-store-website/pages/contact_us.html">Contact Us</a></li>
+                <li><a href="/psu-css-official-merchandise-store-website/pages/announcements.html">Announcements</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <a href="/psu-css-official-merchandise-store-website/pages/login.html"><i class="fa-regular fa-user"></i> Login</a>
+            <a href="/psu-css-official-merchandise-store-website/pages/cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </header>
+
+
+<!-- HEADER -->
+<div class = "header">
+    <h1>Reservation Status</h1>
+    <p>Track your reserved items</p>
+</div>
+
+<!-- MAIN -->
+<div class = "container">
+
+    <!-- CARD 1 -->
+    <div class = "box">
+        <div class = "reservation-id">
+            <h3>Reservation RES-001</h3>
+
+            <span class = "confirmed">
+                <i class = "fa-regular fa-circle-check check"></i> CONFIRMED
+            </span>
+        </div>
+
+        <div class = "product-section">
+            <img src = "/psu-css-official-merchandise-store-website/assets/products/8050b10a-29a4-4f50-91ce-259973914c44.jpg">
+
+            <div class = "product-info">
+                <h3>Code Hearted Bundle 4 - Lanyard + T-Shirt + Polo Shirt</h3>
+                <h2>₱800.00</h2>
+
+                <div class = "details">
+                    <div class = "detail-box">
+                        <i class = "fa-regular fa-calendar reserved-on"></i>
+                        <div>
+                            <p>Reserved On</p>
+                            <h5>April 12, 2026</h5>
+                        </div>
+                    </div>
+
+                    <div class = "detail-box">
+                        <i clas = "fa-regular fa-calendar pickup"></i>
+                        <div>
+                            <p>Pickup Date</p>
+                            <h4>May 5, 2026</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class = "detail-box location">
+                    <i class = "fa-solid fa-location-dot location-dot"></i>
+                    <div>
+                        <p>Pickup Location</p>
+                        <h5>CCS Department Office</h5>
+                    </div>
+                </div>
+
+                <div class = "confirmed-message">
+                    Your reservation is confirmed! Please bring a valid ID when picking up your item.
+                </div>
+
+                <div class = "buttons">
+                    <button>View Details</button>
+                    <button>Cancel Reservation</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class = "box">
+        <div class = "reservation-id">
+            <h3>Reservation RES-002</h3>
+
+            <span class = "pending">
+                <i class = "fa-regular fa-clock clock"></i> PENDING
+            </span>
+        </div>
+
+        <div class = "product-section">
+            <img src = "/psu-css-official-merchandise-store-website/assets/products/cdea0bc6-7b9d-4512-a728-36f47beb9e58.jpg">
+
+            <div class = "product-info">
+                <h3>Code Hearted Bundle 5 - Lanyard + Nameplate</h3>
+                <h2>₱1299.00</h2>
+
+                <div class = "details">
+                    <div class = "detail-box">
+                        <i class = "fa-regular fa-calendar reserved-on"></i>
+                        <div>
+                            <p>Reserved On</p>
+                            <h5>April 15, 2026</h5>
+                        </div>
+                    </div>
+
+                    <div class = "detail-box">
+                        <i class = "fa-regular fa-calendar pickup"></i>
+                        <div>
+                            <p>Pickup Date</p>
+                            <h4>May 5, 2026</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class = "detail-box location">
+                    <i class = "fa-solid fa-location-dot location-dot"></i>
+                    <div>
+                        <p>Pickup Location</p>
+                        <h5>CCS Department Office</h5>
+                    </div>
+                </div>
+
+                <div class = "pending-message">
+                    Your reservation is being processed. You'll receive a confirmation email soon.
+                </div>
+
+                <div class = "buttons">
+                    <button>View Details</button>
+                    <button>Cancel Reservation</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                    <div class="ccs-logo" style="font-size: 0.9rem;">CCS</div>
+                    <strong>Merch Store</strong>
+                </div>
+                <p style="font-size: 0.8rem; opacity: 0.8;">Official merchandise store of Pampanga State University's College of Computing Studies Department.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/shop/shop.html">
+                            All Products
+                        </a>
+                    </li>
+                     <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/shop/shop.html">
+                            Student Designs
+                        </a>
+                    </li>
+                      <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/shop/shop.html">
+                            New Arrivals
+                        </a>
+                    </li>
+                      <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/shop/bundles.html">
+                            Special Offers
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/about_us.html">
+                            About CCS Store
+                        </a>
+                    </li>
+                      <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/announcements.html">
+                            Order and Pickup
+                        </a>
+                    </li>
+                      <li>
+                        <a href="/psu-css-official-merchandise-store-website/pages/contact_us.html">
+                            Contact Us
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com" target="_blank">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com" target="_blank">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="https://www.gmail.com" target="_blank">
+                        <i class="fa-regular fa-envelope"></i>
+                    </a>
+                </div>
+                <ul style="font-size: 0.8rem;">
+                    <li>ccsmerch@psu.edu.ph</li>
+                    <li>Pampanga State University, Cabambangan, Bacolor, Pampanga, 2001, Philippines</li>
+                    <li>CCS Department Office</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Pampanga State University - College of Computing Studies. Designed by CCS students.
+        </div>
+    </footer>
+
+</body>
+</html>
