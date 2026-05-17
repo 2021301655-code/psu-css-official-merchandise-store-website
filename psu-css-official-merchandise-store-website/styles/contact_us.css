@@ -1,12 +1,9 @@
-        :root {
+  :root {
   --primary-blue: #0061c1;
-  --dark-blue: #004085;
   --footer-blue: #003366;
-  --text-dark: #1a1a1a;
   --text-muted: #666;
   --white: #ffffff;
   --border-color: #e0e0e0;
-  --bg-light: #f9f9f9;
 }
 
 * {
@@ -14,11 +11,6 @@
   padding: 0;
   box-sizing: border-box;
   font-family: "Inter", sans-serif;
-}
-
-body {
-  background-color: var(--white);
-  color: var(--text-dark);
 }
 
 /* --- Header --- */
@@ -66,7 +58,6 @@ nav ul {
 }
 nav a {
   text-decoration: none;
-  color: var(--text-dark);
   font-size: 0.9rem;
   font-weight: 500;
 }
@@ -83,7 +74,6 @@ nav .active {
 }
 .user-actions a {
   text-decoration: none;
-  color: var(--text-dark);
   font-size: 0.9rem;
 }
 
